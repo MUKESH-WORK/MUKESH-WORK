@@ -32,38 +32,6 @@ I design and ship **scalable backend microservices**, **cloud-native serverless 
 
 ---
 
-### 🛠️ Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,spring,kafka,nodejs,express,python,postgres,mongodb,react,tailwind,threejs,vite,aws,gcp,docker,githubactions&perline=8" alt="Tech Stack Icons" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL_pgvector-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-
-</div>
-
----
-
 ### 📌 Featured Projects
 
 | Project | Highlights | Core Stack |
@@ -76,20 +44,11 @@ I design and ship **scalable backend microservices**, **cloud-native serverless 
 
 ---
 
-### 📊 GitHub Stats & Trophies
+### 🛠️ Tech Stack
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=MUKESH-WORK&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="GitHub Trophies" />
-
-<br/><br/>
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=MUKESH-WORK&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MUKESH-WORK&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-
-<br/><br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=MUKESH-WORK&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+<img src="https://skillicons.dev/icons?i=java,spring,kafka,nodejs,express,python,postgres,mongodb,react,tailwind,threejs,vite,aws,gcp,docker,githubactions&perline=8" alt="Tech Stack Icons" />
 
 </div>
 
@@ -104,6 +63,21 @@ I design and ship **scalable backend microservices**, **cloud-native serverless 
 - **Cloud & AI Training:** AWS Certified Cloud Practitioner (CLF-C02) Prep · Google Cloud Gen AI Academy APAC · NVIDIA DLI (*Agentic AI Explained*, *Generative AI Explained*)
 
 </details>
+
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=MUKESH-WORK&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MUKESH-WORK&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+
+<br/><br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=MUKESH-WORK&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+
+</div>
 
 ---
 
